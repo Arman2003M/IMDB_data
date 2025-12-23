@@ -1,0 +1,16 @@
+Poster_Link: URL link to the official movie poster image.
+Series_Title: Title of the movie.
+Released_Year: Year when the movie was officially released.
+Certificate:Age certification of the movie, indicating the appropriate audience.
+Runtime: Duration of the movie in minutes.
+Genre: Movie genre(s). A movie may belong to multiple genres (e.g. Action, Drama).
+IMDB_Rating: Average IMDb user rating of the movie (scale from 0 to 10).
+Overview: Short plot summary describing the movie storyline.
+Meta_score: Metacritic score based on critics’ reviews (scale from 0 to 100).
+Director: Name of the movie’s director.
+Star1: Main leading actor/actress of the movie.
+Star2: Second leading actor/actress.
+Star3: Third leading actor/actress.
+Star4: Fourth leading actor/actress.
+No_of_Votes: Total number of user votes received on IMDb.
+Gross: Total worldwide box office revenue of the movie (in US dollars).
